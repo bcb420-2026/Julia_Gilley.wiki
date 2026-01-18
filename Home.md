@@ -7,7 +7,7 @@ This Wiki will serve as a journal for the course BCB420 (2026 winter) to documen
 ## Content
 ["insights!"](https://github.com/bcb420-2026/Julia_Gilley/wiki/Insights)
 ## Course journal entries in order of most recent:
-["1 Initial Docker Setup"](https://github.com/bcb420-2026/Julia_Gilley/wiki/Initial-docker-setup)
+["1 Initial Docker Setup"](https://github.com/bcb420-2026/Julia_Gilley/wiki/1.-Initial-docker-setup)
 
 
 
