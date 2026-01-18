@@ -1,5 +1,4 @@
-# Sample Journal
-## Activity
+## Task Information
 
 **Objective:** objective. . .  
 **Time estimated:** XXX h  
