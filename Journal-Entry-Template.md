@@ -16,7 +16,10 @@ Notes ...
 Notes ...  
 **R code to illustrate actvity 2:**\
 Description of the example R code
-<details><summary><strong>My R code below …</strong></summary>```r # Example R code taken from Wiki setup by Boris Steipe
+<details>
+<summary><strong>My R code below …</strong></summary>
+```r
+# Example R code taken from Wiki setup by Boris Steipe
 N <- 15  # number of nodes
 nMin <- 1 # minimum number of edges
 nMax <- 5 # maximum number of edges
