@@ -13,5 +13,3 @@ Course journal entries in order of most recent:
 
 
 
-{{CC-BY}}
-
