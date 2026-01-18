@@ -5,8 +5,8 @@ This Wiki will serve as a journal for the course BCB420 (2026 winter) to documen
 **Program:** Bioinformatics and Computational Biology (specialist), Computer Science (major)\
 **Email Address:** julia.gilley@mail.utoronto.ca
 ## Content
-["insights!"](https://github.com/bcb420-2026/Julia_Gilley/wiki/Insights)
-["Journal Entry Template"]
+["insights!"](https://github.com/bcb420-2026/Julia_Gilley/wiki/Insights)\
+["Journal Entry Template"](https://github.com/bcb420-2026/Julia_Gilley/wiki/Journal-Entry-Template)
 ## Course journal entries in order of most recent:
 ["1. Initial Docker Setup"](https://github.com/bcb420-2026/Julia_Gilley/wiki/1.-Initial-docker-setup)
 
