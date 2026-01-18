@@ -15,8 +15,7 @@ Notes ...
 #### Activity 2
 Notes ...  
 **R code to illustrate actvity 2:**\
-Description of the example R code
-
+Description of the example R code\
 <details>
 <summary><strong>My R code below …</strong></summary>
 
