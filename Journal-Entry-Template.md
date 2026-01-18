@@ -8,10 +8,10 @@
 
 ## Progress
 
-#### Activity 1
+#### 1. Activity 1
 Notes ...
 
-#### Activity 2
+#### 2. Activity 2
 Notes ...  
 **R code to illustrate activity 2:**\
 Description of the example R code
