@@ -1,4 +1,11 @@
-### Welcome to the Julia_Gilley wiki!
+## Welcome to the Julia_Gilley wiki!
+This Wiki will serve as a journal for the course BCB420 (2026 winter) to document progress.
+## Student Information
+**Student name:** Julia Gilley\
+**Program:** Bioinformatics and Computational Biology (specialist), Computer Science (major)\
+**Email Address:** julia.gilley@mail.utoronto.ca\
+**Course:** [[Category:BCB420_2026]]
+
 
 Course journal entries in order of most recent:
 
