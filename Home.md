@@ -8,8 +8,9 @@ This Wiki will serve as a journal for the course BCB420 (2026 winter) to documen
 [insights!](https://github.com/bcb420-2026/Julia_Gilley/wiki/insights!)\
 [Journal Entry Template](https://github.com/bcb420-2026/Julia_Gilley/wiki/Journal-Entry-Template)
 ## Journal Entries
-[9. A3](https://github.com/bcb420-2026/Julia_Gilley/wiki/A3)
-[6. Dataset selection](https://github.com/bcb420-2026/Julia_Gilley/wiki/6.-Dataset-Selection)  
+[9. A3](https://github.com/bcb420-2026/Julia_Gilley/wiki/A3)  
+[7. Dataset normalization and cleaning (A1)](https://github.com/bcb420-2026/Julia_Gilley/wiki/7.-Dataset-cleaning-and-normalization)  
+[6. Dataset selection (A1)](https://github.com/bcb420-2026/Julia_Gilley/wiki/6.-Dataset-Selection)  
 [5. GEO Exploration](https://github.com/bcb420-2026/Julia_Gilley/wiki/5.-GEO-exploration)  
 [4. Docker Homework](https://github.com/bcb420-2026/Julia_Gilley/wiki/4.-Docker-Homework)  
 [3. R Basics](https://github.com/bcb420-2026/Julia_Gilley/wiki/3.-R-Basics)  
