@@ -8,7 +8,8 @@ This Wiki will serve as a journal for the course BCB420 (2026 winter) to documen
 [insights!](https://github.com/bcb420-2026/Julia_Gilley/wiki/insights!)\
 [Journal Entry Template](https://github.com/bcb420-2026/Julia_Gilley/wiki/Journal-Entry-Template)
 ## Journal Entries
-[9. A3](https://github.com/bcb420-2026/Julia_Gilley/wiki/A3)  
+[10. Presentation of results (A3)](https://github.com/bcb420-2026/Julia_Gilley/wiki/A3)  
+[9. ORA/GSEA (A2)](https://github.com/bcb420-2026/Julia_Gilley/wiki/9.-A2)  
 [8. Differential gene expression (A1)](https://github.com/bcb420-2026/Julia_Gilley/wiki/8.-Differential-gene-expression)  
 [7. Dataset normalization and cleaning (A1)](https://github.com/bcb420-2026/Julia_Gilley/wiki/7.-Dataset-cleaning-and-normalization)  
 [6. Dataset selection (A1)](https://github.com/bcb420-2026/Julia_Gilley/wiki/6.-Dataset-Selection)  
